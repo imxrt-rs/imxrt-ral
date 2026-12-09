@@ -384,6 +384,19 @@ pub mod SYS_PLL3_UPDATE {
             pub const GPC: u32 = 0x01;
         }
     }
+    #[doc = "pfd2_control_mode"]
+    pub mod PFD2_CONTROL_MODE {
+        pub const offset: u32 = 7;
+        pub const mask: u32 = 0x01 << offset;
+        pub mod R {}
+        pub mod W {}
+        pub mod RW {
+            #[doc = "Software Mode (Default)"]
+            pub const SW: u32 = 0;
+            #[doc = "GPC Mode"]
+            pub const GPC: u32 = 0x01;
+        }
+    }
     #[doc = "pfd3_control_mode"]
     pub mod PFD3_CONTROL_MODE {
         pub const offset: u32 = 8;

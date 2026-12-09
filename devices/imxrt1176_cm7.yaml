@@ -18,6 +18,7 @@ _include:
   - "common_patches/dma0/tcd_cluster.yaml"
   - "common_patches/usb1.yaml"
   - "common_patches/lpuart_ridmae.yaml"
+  - "common_patches/anadig_pll_pfd2_control_mode.yaml"
 
 # Rename USB to match 10xx families.
 # This requires that we remove USB2 peripherals,

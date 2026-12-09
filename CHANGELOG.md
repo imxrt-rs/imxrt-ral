@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+Fix the spelling of "PFD2" in the `SYS_PLL3_UPDATE` register, affecting
+1170MCUs. Although the mispelled field is still available, prefer the field with
+correct spelling.
+
 ## [0.6.3] 2026-11-09
 
 Increase `SHIFTSTAT, SHIFTERR, TIMSTAT, SHIFTSIEN, SHIFTEIEN, TIMIEN, SHIFTSDEN`

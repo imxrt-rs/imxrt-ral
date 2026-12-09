@@ -1,0 +1,14 @@
+# We have Phase Fractional Dividers (PFD), and a Portable Document Format
+# (PDF). Fix the spelling. Note that the 1180 has a correct register name with
+# mispelling in the docs. I'm not going to patch that.
+ANADIG_PLL:
+  SYS_PLL3_UPDATE:
+    _add:
+      PFD2_CONTROL_MODE:
+        description: pfd2_control_mode
+        bitOffset: 7
+        bitWidth: 1
+        access: read-write
+    PFD2_CONTROL_MODE:
+      SW: [0, "Software Mode (Default)"]
+      GPC: [1, "GPC Mode"]
